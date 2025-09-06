@@ -6,3 +6,4 @@
 - 2025-09-05: refactor contract for gas efficiency
 - 2025-09-05: add tests for the allowlist
 - 2025-09-06: optimize tokenURI loop
+- 2025-09-06: add initial project scaffold
