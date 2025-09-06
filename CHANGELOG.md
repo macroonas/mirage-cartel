@@ -5,3 +5,4 @@
 - 2025-09-05: add security notes
 - 2025-09-05: refactor contract for gas efficiency
 - 2025-09-05: add tests for the allowlist
+- 2025-09-06: optimize tokenURI loop
