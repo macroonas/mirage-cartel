@@ -11,3 +11,4 @@
 - 2025-09-07: fix royalty calculation
 - 2025-09-08: add CI workflow
 - 2025-09-09: wire up wallet connect
+- 2025-09-09: clean up unused imports
