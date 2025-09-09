@@ -10,3 +10,4 @@
 - 2025-09-06: fix nonce handling in mint
 - 2025-09-07: fix royalty calculation
 - 2025-09-08: add CI workflow
+- 2025-09-09: wire up wallet connect
